@@ -19,16 +19,16 @@ public class KeyHandler implements KeyListener {
 
 		int code = e.getKeyCode();
 
-		if (code == KeyEvent.VK_W) {
+		if (code == KeyEvent.VK_W || code == KeyEvent.VK_UP ) {
 			upPressed = true;  // tecla W Presionada
 		}
-		if (code == KeyEvent.VK_S) {
+		if (code == KeyEvent.VK_S || code == KeyEvent.VK_DOWN ) {
 			downPressed = true;  // tecla S Presionada
 		}
-		if (code == KeyEvent.VK_A) {
+		if (code == KeyEvent.VK_A || code == KeyEvent.VK_LEFT ) {
 			leftPressed = true; // tecla A Presionada
 		}
-		if (code == KeyEvent.VK_D) {
+		if (code == KeyEvent.VK_D || code == KeyEvent.VK_RIGHT ) {
 			rightPressed = true; // tecla D Presionada
 		}
 
@@ -38,17 +38,17 @@ public class KeyHandler implements KeyListener {
 	public void keyReleased(KeyEvent e) {
 		int code = e.getKeyCode();
 
-		if (code == KeyEvent.VK_W) {
-			upPressed = false; // tecla W soltada
+		if (code == KeyEvent.VK_W || code == KeyEvent.VK_UP  ) {
+			upPressed = false;  // tecla W Presionada
 		}
-		if (code == KeyEvent.VK_S) {
-			downPressed = false; // tecla S soltada
+		if (code == KeyEvent.VK_S || code == KeyEvent.VK_DOWN ) {
+			downPressed = false;  // tecla S Presionada
 		}
-		if (code == KeyEvent.VK_A) {
-			leftPressed = false; // tecla A soltada
+		if (code == KeyEvent.VK_A || code == KeyEvent.VK_LEFT ) {
+			leftPressed = false; // tecla A Presionada
 		}
-		if (code == KeyEvent.VK_D) {
-			rightPressed = false; // tecla D soltada
+		if (code == KeyEvent.VK_D || code == KeyEvent.VK_RIGHT ) {
+			rightPressed = false; // tecla D Presionada
 		}
 
 	}
